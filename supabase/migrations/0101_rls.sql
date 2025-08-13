@@ -1,0 +1,6 @@
+-- Enable Row Level Security on tables (not views)
+-- Temporarily disabled for development - uncomment when authentication is implemented
+-- ALTER TABLE users ENABLE ROW LEVEL SECURITY;
+-- ALTER TABLE services ENABLE ROW LEVEL SECURITY;
+-- ALTER TABLE alerts ENABLE ROW LEVEL SECURITY;
+-- ALTER TABLE user_services ENABLE ROW LEVEL SECURITY;

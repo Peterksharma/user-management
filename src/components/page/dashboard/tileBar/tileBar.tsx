@@ -1,26 +1,55 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Users, Shield, CreditCard, Activity, TrendingUp } from "lucide-react";
-import userData from "@/data/users/user.json";
-import servicesData from "@/data/services/services.json";
 
-export default function TileBar() {
+interface User {
+    id: string;
+    first_name: string;
+    last_name: string;
+    email: string;
+    status: string;
+    role: string;
+}
+
+interface Service {
+    id: string;
+    name: string;
+    category: string;
+    cost: number;
+    billing_cycle: string;
+}
+
+interface UserService {
+    id: string;
+    user_id: string;
+    service_id: string;
+    status: string;
+}
+
+interface TileBarProps {
+    users: User[];
+    services: Service[];
+    userServices: UserService[];
+}
+
+export default function TileBar({ users, services, userServices }: TileBarProps) {
     // Calculate statistics from data
-    const totalUsers = userData.users.length;
-    const activeUsers = userData.users.filter(user => user.status === 'Active').length;
-    const inactiveUsers = userData.users.filter(user => user.status === 'Inactive').length;
+    const totalUsers = users.length;
+    const activeUsers = users.filter(user => user.status === 'Active').length;
+    const inactiveUsers = users.filter(user => user.status === 'Inactive').length;
     
-    const totalServices = servicesData.services.length;
+    const totalServices = services.length;
     
-    // Calculate total subscription costs
-    const totalSubscriptionCost = userData.users.reduce((total, user) => {
-        return total + user.subscriptions.reduce((userTotal, sub) => userTotal + sub.cost, 0);
+    // Calculate total subscription costs from user_services
+    const totalSubscriptionCost = userServices.reduce((total, userService) => {
+        const service = services.find(s => s.id === userService.service_id);
+        return total + (service?.cost || 0);
     }, 0);
     
     // Calculate average cost per user
     const averageCostPerUser = totalUsers > 0 ? Math.round(totalSubscriptionCost / totalUsers) : 0;
     
     // Count different roles
-    const roleCounts = userData.users.reduce((acc, user) => {
+    const roleCounts = users.reduce((acc, user) => {
         acc[user.role] = (acc[user.role] || 0) + 1;
         return acc;
     }, {} as Record<string, number>);

@@ -16,6 +16,7 @@ export default function DashboardLayout({
         <div>
             <Header />
             {!isDashboardHome && <NavBar />}
+            
             <main>
                 {children}
             </main>

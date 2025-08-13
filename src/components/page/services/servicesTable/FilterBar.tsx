@@ -50,8 +50,8 @@ export default function FilterBar({ onFiltersChange }: FilterBarProps) {
     );
 
     return (
-        <div className="bg-white border border-gray-200 rounded-lg p-4 mb-6">
-            <div className="flex flex-col lg:flex-row gap-4 items-start lg:items-center">
+        <div className="bg-white border border-gray-200 rounded-lg p-6 mb-6 shadow-sm">
+            <div className="flex flex-col lg:flex-row gap-6 items-start lg:items-center">
                 {/* Search Input */}
                 <div className="flex-1 min-w-0">
                     <div className="relative">

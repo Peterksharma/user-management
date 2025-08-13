@@ -3,28 +3,29 @@
 import { useState } from "react";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Button } from "@/components/ui/button";
-import { ChevronDown, ChevronRight } from "lucide-react";
+import { ChevronDown, ChevronRight, Edit, Trash2 } from "lucide-react";
+import EditServiceSheet from "../managementBar/EditServiceSheet";
+import DeleteServiceSheet from "../managementBar/deleteServiceSheet";
 
 interface Service {
     id: string;
     name: string;
     category: string;
-    provider: string;
     description: string;
     cost: number;
-    billingCycle: string;
+    billing_cycle: string;
     status: string;
-    licenseType: string;
-    features: string[];
-    createdAt: string;
-    updatedAt: string;
+    license_type: string;
+    created_at: string;
+    updated_at: string;
 }
 
 interface ServicesTableProps {
     services: Service[];
+    onServiceUpdated: () => void;
 }
 
-export default function ServicesTable({ services }: ServicesTableProps) {
+export default function ServicesTable({ services, onServiceUpdated }: ServicesTableProps) {
     const [expandedRows, setExpandedRows] = useState<Set<number>>(new Set());
 
     const toggleRow = (index: number) => {
@@ -52,12 +53,12 @@ export default function ServicesTable({ services }: ServicesTableProps) {
                     <TableHead></TableHead>
                     <TableHead>Service Name</TableHead>
                     <TableHead>Category</TableHead>
-                    <TableHead>Provider</TableHead>
                     <TableHead>Cost</TableHead>
                     <TableHead>Billing Cycle</TableHead>
                     <TableHead>Status</TableHead>
                     <TableHead>License Type</TableHead>
                     <TableHead>Created At</TableHead>
+                    <TableHead className="text-right">Actions</TableHead>
                 </TableRow>
             </TableHeader>
             <TableBody>
@@ -85,9 +86,8 @@ export default function ServicesTable({ services }: ServicesTableProps) {
                                     {service.category}
                                 </span>
                             </TableCell>
-                            <TableCell>{service.provider}</TableCell>
                             <TableCell className="font-medium">${service.cost}</TableCell>
-                            <TableCell>{service.billingCycle}</TableCell>
+                            <TableCell>{service.billing_cycle}</TableCell>
                             <TableCell>
                                 <span className={`px-2 py-1 rounded-full text-xs font-medium ${
                                     service.status === 'Active' ? 'bg-green-100 text-green-800' :
@@ -96,8 +96,14 @@ export default function ServicesTable({ services }: ServicesTableProps) {
                                     {service.status}
                                 </span>
                             </TableCell>
-                            <TableCell>{service.licenseType}</TableCell>
-                            <TableCell>{formatDate(service.createdAt)}</TableCell>
+                            <TableCell>{service.license_type}</TableCell>
+                            <TableCell>{formatDate(service.created_at)}</TableCell>
+                            <TableCell className="text-right">
+                                <div className="flex justify-end gap-2">
+                                    <EditServiceSheet service={service} onServiceUpdated={onServiceUpdated} />
+                                    <DeleteServiceSheet onServiceDeleted={onServiceUpdated} />
+                                </div>
+                            </TableCell>
                         </TableRow>,
                         isExpanded && (
                             <TableRow key={`details-${index}`}>
@@ -109,11 +115,7 @@ export default function ServicesTable({ services }: ServicesTableProps) {
                                             <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                                                 <div>
                                                     <span className="font-medium text-gray-600 text-sm">Description</span>
-                                                    <p className="text-sm">{service.description}</p>
-                                                </div>
-                                                <div>
-                                                    <span className="font-medium text-gray-600 text-sm">Provider</span>
-                                                    <p className="text-sm">{service.provider}</p>
+                                                    <p className="text-sm">{service.description || 'No description available'}</p>
                                                 </div>
                                                 <div>
                                                     <span className="font-medium text-gray-600 text-sm">Category</span>
@@ -125,24 +127,16 @@ export default function ServicesTable({ services }: ServicesTableProps) {
                                                 </div>
                                                 <div>
                                                     <span className="font-medium text-gray-600 text-sm">Billing Cycle</span>
-                                                    <p className="text-sm">{service.billingCycle}</p>
+                                                    <p className="text-sm">{service.billing_cycle}</p>
                                                 </div>
                                                 <div>
                                                     <span className="font-medium text-gray-600 text-sm">License Type</span>
-                                                    <p className="text-sm">{service.licenseType}</p>
+                                                    <p className="text-sm">{service.license_type}</p>
                                                 </div>
-                                            </div>
-                                        </div>
-
-                                        {/* Features Card */}
-                                        <div className="bg-white p-4 rounded-lg border">
-                                            <h4 className="font-semibold text-lg mb-3 text-gray-800">Features ({service.features.length})</h4>
-                                            <div className="flex flex-wrap gap-2">
-                                                {service.features.map((feature, idx) => (
-                                                    <span key={idx} className="px-3 py-1 bg-green-100 text-green-800 text-sm rounded-full">
-                                                        {feature}
-                                                    </span>
-                                                ))}
+                                                <div>
+                                                    <span className="font-medium text-gray-600 text-sm">Status</span>
+                                                    <p className="text-sm">{service.status}</p>
+                                                </div>
                                             </div>
                                         </div>
 
@@ -152,11 +146,11 @@ export default function ServicesTable({ services }: ServicesTableProps) {
                                             <div className="grid grid-cols-2 gap-4">
                                                 <div>
                                                     <span className="font-medium text-gray-600 text-sm">Created At</span>
-                                                    <p className="text-sm">{formatDate(service.createdAt)}</p>
+                                                    <p className="text-sm">{formatDate(service.created_at)}</p>
                                                 </div>
                                                 <div>
-                                                    <span className="font-medium text-gray-600 text-sm">Last Updated</span>
-                                                    <p className="text-sm">{formatDate(service.updatedAt)}</p>
+                                                    <span className="font-medium text-gray-600 text-sm">Updated At</span>
+                                                    <p className="text-sm">{formatDate(service.updated_at)}</p>
                                                 </div>
                                             </div>
                                         </div>

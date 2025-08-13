@@ -67,6 +67,7 @@ export default function AddServiceSheet() {
                                 onChange={(e) => handleInputChange("name", e.target.value)}
                                 placeholder="e.g., Cursor Pro"
                                 required
+                                className="px-4"
                             />
                         </div>
                         <div className="space-y-2">
@@ -97,6 +98,7 @@ export default function AddServiceSheet() {
                                 onChange={(e) => handleInputChange("provider", e.target.value)}
                                 placeholder="e.g., Microsoft, AWS"
                                 required
+                                className="px-4"
                             />
                         </div>
                         <div className="space-y-2">
@@ -108,6 +110,7 @@ export default function AddServiceSheet() {
                                 onChange={(e) => handleInputChange("cost", e.target.value)}
                                 placeholder="0"
                                 required
+                                className="px-4"
                             />
                         </div>
                     </div>
@@ -151,6 +154,7 @@ export default function AddServiceSheet() {
                             onChange={(e) => handleInputChange("description", e.target.value)}
                             placeholder="Brief description of the service"
                             required
+                            className="px-4"
                         />
                     </div>
 
@@ -161,6 +165,7 @@ export default function AddServiceSheet() {
                             value={formData.features}
                             onChange={(e) => handleInputChange("features", e.target.value)}
                             placeholder="e.g., Code completion, AI assistance, Git integration"
+                            className="px-4"
                         />
                     </div>
 

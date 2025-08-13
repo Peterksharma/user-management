@@ -11,7 +11,7 @@ interface FilterState {
     role: string;
     status: string;
     department: string;
-    subscriptionType: string;
+    serviceCategory: string;
 }
 
 interface FilterBarProps {
@@ -24,7 +24,7 @@ export default function FilterBar({ onFiltersChange }: FilterBarProps) {
         role: "all",
         status: "all",
         department: "all",
-        subscriptionType: "all"
+        serviceCategory: "all"
     });
 
     const handleFilterChange = (field: string, value: string) => {
@@ -39,7 +39,7 @@ export default function FilterBar({ onFiltersChange }: FilterBarProps) {
             role: "all",
             status: "all",
             department: "all",
-            subscriptionType: "all"
+            serviceCategory: "all"
         };
         setFilters(clearedFilters);
         onFiltersChange?.(clearedFilters);
@@ -50,8 +50,8 @@ export default function FilterBar({ onFiltersChange }: FilterBarProps) {
     );
 
     return (
-        <div className="bg-white border border-gray-200 rounded-lg p-4 mb-6">
-            <div className="flex flex-col lg:flex-row gap-4 items-start lg:items-center">
+        <div className="bg-white border border-gray-200 rounded-lg p-6 mb-6 shadow-sm">
+            <div className="flex flex-col lg:flex-row gap-6 items-start lg:items-center">
                 {/* Search Input */}
                 <div className="flex-1 min-w-0">
                     <div className="relative">
@@ -74,9 +74,7 @@ export default function FilterBar({ onFiltersChange }: FilterBarProps) {
                         <SelectContent>
                             <SelectItem value="all">All Roles</SelectItem>
                             <SelectItem value="Admin">Admin</SelectItem>
-                            <SelectItem value="Manager">Manager</SelectItem>
                             <SelectItem value="User">User</SelectItem>
-                            <SelectItem value="Executive">Executive</SelectItem>
                         </SelectContent>
                     </Select>
                 </div>
@@ -104,33 +102,31 @@ export default function FilterBar({ onFiltersChange }: FilterBarProps) {
                         <SelectContent>
                             <SelectItem value="all">All Departments</SelectItem>
                             <SelectItem value="Engineering">Engineering</SelectItem>
-                            <SelectItem value="Design">Design</SelectItem>
                             <SelectItem value="Marketing">Marketing</SelectItem>
                             <SelectItem value="Sales">Sales</SelectItem>
-                            <SelectItem value="Human Resources">Human Resources</SelectItem>
+                            <SelectItem value="HR">HR</SelectItem>
                             <SelectItem value="IT">IT</SelectItem>
-                            <SelectItem value="Operations">Operations</SelectItem>
-                            <SelectItem value="Customer Success">Customer Success</SelectItem>
-                            <SelectItem value="Data Analytics">Data Analytics</SelectItem>
-                            <SelectItem value="DevOps">DevOps</SelectItem>
+                            <SelectItem value="Customer Support">Customer Support</SelectItem>
+                            <SelectItem value="Finance">Finance</SelectItem>
                         </SelectContent>
                     </Select>
                 </div>
 
-                {/* Subscription Type Filter */}
+                {/* Service Category Filter */}
                 <div className="w-full lg:w-48">
-                    <Select value={filters.subscriptionType} onValueChange={(value) => handleFilterChange("subscriptionType", value)}>
+                    <Select value={filters.serviceCategory} onValueChange={(value) => handleFilterChange("serviceCategory", value)}>
                         <SelectTrigger>
-                            <SelectValue placeholder="All Subscription Types" />
+                            <SelectValue placeholder="All Service Categories" />
                         </SelectTrigger>
                         <SelectContent>
-                            <SelectItem value="all">All Subscription Types</SelectItem>
-                            <SelectItem value="Basic">Basic</SelectItem>
-                            <SelectItem value="Pro">Pro</SelectItem>
-                            <SelectItem value="Professional">Professional</SelectItem>
-                            <SelectItem value="Enterprise">Enterprise</SelectItem>
-                            <SelectItem value="Executive">Executive</SelectItem>
-                            <SelectItem value="All Access">All Access</SelectItem>
+                            <SelectItem value="all">All Service Categories</SelectItem>
+                            <SelectItem value="Productivity">Productivity</SelectItem>
+                            <SelectItem value="Communication">Communication</SelectItem>
+                            <SelectItem value="Design">Design</SelectItem>
+                            <SelectItem value="Development">Development</SelectItem>
+                            <SelectItem value="Project Management">Project Management</SelectItem>
+                            <SelectItem value="Marketing">Marketing</SelectItem>
+                            <SelectItem value="Finance">Finance</SelectItem>
                         </SelectContent>
                     </Select>
                 </div>
@@ -205,11 +201,11 @@ export default function FilterBar({ onFiltersChange }: FilterBarProps) {
                                 </button>
                             </span>
                         )}
-                        {filters.subscriptionType !== "all" && (
+                        {filters.serviceCategory !== "all" && (
                             <span className="inline-flex items-center gap-1 px-2 py-1 bg-indigo-100 text-indigo-800 text-xs rounded-full">
-                                Subscription: {filters.subscriptionType}
+                                Service Category: {filters.serviceCategory}
                                 <button
-                                    onClick={() => handleFilterChange("subscriptionType", "all")}
+                                    onClick={() => handleFilterChange("serviceCategory", "all")}
                                     className="ml-1 hover:bg-indigo-200 rounded-full p-0.5"
                                 >
                                     <X className="h-3 w-3" />

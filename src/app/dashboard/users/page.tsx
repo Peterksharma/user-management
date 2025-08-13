@@ -1,17 +1,17 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect, useCallback } from "react";
 import UserTable from "@/components/page/user/userTable/UserTable";
 import ManagementBar from "@/components/page/user/managementBar/ManagementBar";
 import FilterBar from "@/components/page/user/userTable/FilterBar";
-import userData from "@/data/users/user.json";
+import { supabase } from "@/lib/supabase";
 
 interface FilterState {
     search: string;
     role: string;
     status: string;
     department: string;
-    subscriptionType: string;
+    serviceCategory: string;
 }
 
 export default function Users() {
@@ -20,16 +20,56 @@ export default function Users() {
         role: "all",
         status: "all",
         department: "all",
-        subscriptionType: "all"
+        serviceCategory: "all"
     });
+
+    const [users, setUsers] = useState<any[]>([]);
+    const [loading, setLoading] = useState(true);
+
+    // Fetch users from Supabase
+    const fetchUsers = useCallback(async () => {
+        try {
+            setLoading(true);
+            // Fetch users from Supabase
+            const { data, error } = await supabase
+                .from('users')
+                .select(`
+                    *,
+                    user_services (
+                        id,
+                        status,
+                        assigned_date,
+                        renewal_date,
+                        services (
+                            id,
+                            name,
+                            category,
+                            cost,
+                            billing_cycle
+                        )
+                    )
+                `);
+            
+            if (error) throw error;
+            setUsers(data || []);
+        } catch (error) {
+            console.error('Error fetching users:', error);
+        } finally {
+            setLoading(false);
+        }
+    }, []);
+
+    useEffect(() => {
+        fetchUsers();
+    }, [fetchUsers]);
 
     // Filter the users based on current filters
     const filteredUsers = useMemo(() => {
-        return userData.users.filter(user => {
+        return users.filter(user => {
             // Search filter
             if (filters.search) {
                 const searchTerm = filters.search.toLowerCase();
-                const searchableText = `${user.firstName} ${user.lastName} ${user.email} ${user.jobTitle}`.toLowerCase();
+                const searchableText = `${user.first_name} ${user.last_name} ${user.email} ${user.job_title}`.toLowerCase();
                 if (!searchableText.includes(searchTerm)) {
                     return false;
                 }
@@ -50,31 +90,44 @@ export default function Users() {
                 return false;
             }
 
-            // Subscription type filter
-            if (filters.subscriptionType !== "all") {
-                const hasMatchingSubscription = user.subscriptions.some(sub => sub.type === filters.subscriptionType);
-                if (!hasMatchingSubscription) {
-                    return false;
-                }
+            // Service category filter
+            if (filters.serviceCategory !== "all") {
+                // TODO: Implement service category filtering when user_services data is available
+                return true;
             }
 
             return true;
         });
-    }, [filters]);
+    }, [filters, users]);
 
     const handleFiltersChange = (newFilters: FilterState) => {
         setFilters(newFilters);
     };
 
+    if (loading) {
+        return (
+            <div className="p-8 space-y-8">
+                <div className="text-center space-y-4">
+                    <h1 className="text-3xl font-bold text-gray-900">User Management</h1>
+                    <p className="text-gray-600">Loading users...</p>
+                </div>
+            </div>
+        );
+    }
+
     return (
-        <div className="p-6 space-y-6">
+        <div className="p-8 space-y-8">
             <div className="text-center space-y-4">
                 <h1 className="text-3xl font-bold text-gray-900">User Management</h1>
                 <p className="text-gray-600">Manage and monitor all users in the system</p>
             </div>
-            <ManagementBar />
+            <ManagementBar onUserCreated={fetchUsers} onUserDeleted={fetchUsers} />
             <FilterBar onFiltersChange={handleFiltersChange} />
-            <UserTable users={filteredUsers} />
+            <UserTable 
+                users={filteredUsers} 
+                onUserUpdated={fetchUsers}
+                onUserServicesUpdated={fetchUsers}
+            />
         </div>
     );
 }
