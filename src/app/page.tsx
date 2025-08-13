@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Users, Shield, Settings, BarChart3 } from "lucide-react";
+import { FaUserNinja } from "react-icons/fa";
 
 export default function Home() {
   return (
@@ -9,7 +9,7 @@ export default function Home() {
       <nav className="px-6 py-4 border-b bg-white">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <div className="flex items-center space-x-2">
-            <Users className="w-8 h-8 text-blue-600" />
+            <FaUserNinja className="w-8 h-8 text-blue-600" />
             <span className="text-xl font-bold text-gray-900">UserManagment</span>
           </div>
           <Link href="/dashboard">
@@ -25,9 +25,9 @@ export default function Home() {
             Welcome to the
             <span className="block text-blue-600">User Management System</span>
           </h1>
-          
+
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Streamline your organization's user management with our comprehensive platform. 
+            Streamline your organization&apos;s user management with our comprehensive platform.
             Manage users, permissions, and services all in one place.
           </p>
 

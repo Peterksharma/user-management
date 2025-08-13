@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { CreditCard, PieChart, AlertTriangle } from "lucide-react";
 import userData from "@/data/users/user.json";
 import servicesData from "@/data/services/services.json";
+import AlertFeed from "@/components/global/alerts/AlertFeed";
 
 export default function Dashboard() {
     // Calculate cost breakdown by service
@@ -99,12 +100,13 @@ export default function Dashboard() {
                         Active Alerts
                     </CardTitle>
                 </CardHeader>
-                <CardContent>
-                    <div className="text-center py-8">
-                        <AlertTriangle className="h-12 w-12 text-gray-300 mx-auto mb-4" />
-                        <p className="text-gray-500">No active alerts at the moment</p>
-                        <p className="text-sm text-gray-400 mt-2">System is running smoothly</p>
-                    </div>
+                <CardContent className="p-0">
+                    <AlertFeed 
+                        variant="full" 
+                        maxHeight="max-h-96"
+                        showHeader={false}
+                        showFooter={false}
+                    />
                 </CardContent>
             </Card>
         </div>

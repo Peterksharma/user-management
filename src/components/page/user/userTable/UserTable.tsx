@@ -51,6 +51,16 @@ interface UserTableProps {
     users: User[];
 }
 
+interface Subscription {
+    name: string;
+    type: string;
+    status: string;
+    cost: number;
+    billingCycle: string;
+    startDate: string;
+    endDate: string;
+}
+
 export default function UserTable({ users }: UserTableProps) {
     const [expandedRows, setExpandedRows] = useState<Set<number>>(new Set());
 
@@ -72,7 +82,7 @@ export default function UserTable({ users }: UserTableProps) {
         });
     };
 
-    const getTotalSubscriptionCost = (subscriptions: any[]) => {
+    const getTotalSubscriptionCost = (subscriptions: Subscription[]) => {
         return subscriptions.reduce((total, sub) => total + sub.cost, 0);
     };
 

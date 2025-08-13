@@ -6,12 +6,20 @@ import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Search, Filter, X } from "lucide-react";
 
+interface FilterState {
+    search: string;
+    role: string;
+    status: string;
+    department: string;
+    subscriptionType: string;
+}
+
 interface FilterBarProps {
-    onFiltersChange?: (filters: any) => void;
+    onFiltersChange?: (filters: FilterState) => void;
 }
 
 export default function FilterBar({ onFiltersChange }: FilterBarProps) {
-    const [filters, setFilters] = useState({
+    const [filters, setFilters] = useState<FilterState>({
         search: "",
         role: "all",
         status: "all",

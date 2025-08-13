@@ -6,8 +6,16 @@ import ManagementBar from "@/components/page/user/managementBar/ManagementBar";
 import FilterBar from "@/components/page/user/userTable/FilterBar";
 import userData from "@/data/users/user.json";
 
+interface FilterState {
+    search: string;
+    role: string;
+    status: string;
+    department: string;
+    subscriptionType: string;
+}
+
 export default function Users() {
-    const [filters, setFilters] = useState({
+    const [filters, setFilters] = useState<FilterState>({
         search: "",
         role: "all",
         status: "all",
@@ -54,7 +62,7 @@ export default function Users() {
         });
     }, [filters]);
 
-    const handleFiltersChange = (newFilters: any) => {
+    const handleFiltersChange = (newFilters: FilterState) => {
         setFilters(newFilters);
     };
 

@@ -1,0 +1,68 @@
+{
+    "alerts": [
+        {
+            "id": "1",
+            "type": "warning",
+            "title": "Service Expiration",
+            "message": "AWS Business Support subscription expires in 7 days",
+            "timestamp": "2024-12-12T10:30:00Z",
+            "read": false
+        },
+        {
+            "id": "2",
+            "type": "info",
+            "title": "New User Registration",
+            "message": "Sarah Johnson has been added to the system",
+            "timestamp": "2024-12-12T09:15:00Z",
+            "read": false
+        },
+        {
+            "id": "3",
+            "type": "success",
+            "title": "Backup Complete",
+            "message": "Daily system backup completed successfully",
+            "timestamp": "2024-12-12T08:00:00Z",
+            "read": true
+        },
+        {
+            "id": "4",
+            "type": "error",
+            "title": "Service Outage",
+            "message": "GitHub Enterprise experiencing connectivity issues",
+            "timestamp": "2024-12-12T07:45:00Z",
+            "read": false
+        },
+        {
+            "id": "5",
+            "type": "warning",
+            "title": "License Limit Approaching",
+            "message": "Microsoft 365 licenses are at 85% capacity",
+            "timestamp": "2024-12-12T06:30:00Z",
+            "read": false
+        },
+        {
+            "id": "6",
+            "type": "info",
+            "title": "System Maintenance",
+            "message": "Scheduled maintenance window: Dec 15, 2:00-4:00 AM",
+            "timestamp": "2024-12-12T05:00:00Z",
+            "read": true
+        },
+        {
+            "id": "7",
+            "type": "success",
+            "title": "Security Scan Complete",
+            "message": "Monthly security vulnerability scan completed - no issues found",
+            "timestamp": "2024-12-12T04:15:00Z",
+            "read": true
+        },
+        {
+            "id": "8",
+            "type": "error",
+            "title": "Database Connection Issue",
+            "message": "Primary database experiencing intermittent connection drops",
+            "timestamp": "2024-12-12T03:45:00Z",
+            "read": false
+        }
+    ]
+}
