@@ -1,0 +1,1082 @@
+{
+    "users": [
+        {
+            "id": "usr-001",
+            "firstName": "Terry",
+            "lastName": "Cruise",
+            "email": "terry.cruise@techcorp.com",
+            "phone": "+1-555-234-5678",
+            "address": "1247 Innovation Drive, Suite 200",
+            "city": "San Francisco",
+            "state": "CA",
+            "zip": "94107",
+            "country": "USA",
+            "department": "Engineering",
+            "jobTitle": "Senior Software Engineer",
+            "manager": "usr-008",
+            "role": "Admin",
+            "status": "Active",
+            "lastLogin": "2024-12-12T14:30:00Z",
+            "createdAt": "2021-01-01T00:00:00Z",
+            "updatedAt": "2024-12-12T14:30:00Z",
+            "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+            "timezone": "America/Los_Angeles",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "Cursor Pro",
+                    "type": "Pro",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-01-01T00:00:00Z",
+                    "endDate": "2025-01-01T00:00:00Z"
+                },
+                {
+                    "name": "GitHub Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 21,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-01-01T00:00:00Z",
+                    "endDate": "2025-01-01T00:00:00Z"
+                },
+                {
+                    "name": "AWS Business Support",
+                    "type": "Business",
+                    "status": "Active",
+                    "cost": 100,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-01-01T00:00:00Z",
+                    "endDate": "2025-01-01T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "admin.all",
+                "user.create",
+                "user.edit",
+                "user.delete",
+                "service.manage"
+            ],
+            "assignedServices": [
+                "srv-003",
+                "srv-008",
+                "srv-011",
+                "srv-012",
+                "srv-016"
+            ],
+            "emergencyContact": {
+                "name": "Lisa Cruise",
+                "relationship": "Spouse",
+                "phone": "+1-555-234-5679",
+                "email": "lisa.cruise@gmail.com"
+            }
+        },
+        {
+            "id": "usr-002",
+            "firstName": "Sarah",
+            "lastName": "Johnson",
+            "email": "sarah.johnson@techcorp.com",
+            "phone": "+1-555-345-6789",
+            "address": "892 Market Street, Apt 4B",
+            "city": "New York",
+            "state": "NY",
+            "zip": "10001",
+            "country": "USA",
+            "department": "Design",
+            "jobTitle": "UX/UI Designer",
+            "manager": "usr-009",
+            "role": "User",
+            "status": "Active",
+            "lastLogin": "2024-12-11T16:45:00Z",
+            "createdAt": "2021-02-15T00:00:00Z",
+            "updatedAt": "2021-02-15T00:00:00Z",
+            "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+            "timezone": "America/New_York",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "Adobe Creative Cloud",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 75,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-02-15T00:00:00Z",
+                    "endDate": "2025-02-15T00:00:00Z"
+                },
+                {
+                    "name": "Figma Professional",
+                    "type": "Professional",
+                    "status": "Active",
+                    "cost": 12,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-02-15T00:00:00Z",
+                    "endDate": "2025-02-15T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.view",
+                "user.edit_own"
+            ],
+            "assignedServices": [
+                "srv-004",
+                "srv-007",
+                "srv-011",
+                "srv-005"
+            ],
+            "emergencyContact": {
+                "name": "Mark Johnson",
+                "relationship": "Brother",
+                "phone": "+1-555-345-6790",
+                "email": "mark.j@gmail.com"
+            }
+        },
+        {
+            "id": "usr-003",
+            "firstName": "Michael",
+            "lastName": "Chen",
+            "email": "michael.chen@techcorp.com",
+            "phone": "+1-555-456-7890",
+            "address": "3456 Tech Boulevard",
+            "city": "Austin",
+            "state": "TX",
+            "zip": "78701",
+            "country": "USA",
+            "department": "Engineering",
+            "jobTitle": "Engineering Manager",
+            "manager": null,
+            "role": "Manager",
+            "status": "Active",
+            "lastLogin": "2024-12-13T09:15:00Z",
+            "createdAt": "2021-03-20T00:00:00Z",
+            "updatedAt": "2024-12-13T09:15:00Z",
+            "avatar": "https://randomuser.me/api/portraits/men/56.jpg",
+            "timezone": "America/Chicago",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "GitHub Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 21,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-03-20T00:00:00Z",
+                    "endDate": "2025-03-20T00:00:00Z"
+                },
+                {
+                    "name": "Cursor Pro",
+                    "type": "Pro",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-03-20T00:00:00Z",
+                    "endDate": "2025-03-20T00:00:00Z"
+                },
+                {
+                    "name": "Notion Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-03-20T00:00:00Z",
+                    "endDate": "2025-03-20T00:00:00Z"
+                },
+                {
+                    "name": "Slack Enterprise Grid",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 26.25,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-03-20T00:00:00Z",
+                    "endDate": "2025-03-20T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.create",
+                "user.edit",
+                "user.view_all",
+                "team.manage"
+            ],
+            "assignedServices": [
+                "srv-008",
+                "srv-003",
+                "srv-011",
+                "srv-012",
+                "srv-009",
+                "srv-013"
+            ],
+            "emergencyContact": {
+                "name": "Jennifer Chen",
+                "relationship": "Wife",
+                "phone": "+1-555-456-7891",
+                "email": "jen.chen@outlook.com"
+            }
+        },
+        {
+            "id": "usr-004",
+            "firstName": "Emily",
+            "lastName": "Rodriguez",
+            "email": "emily.rodriguez@techcorp.com",
+            "phone": "+1-555-567-8901",
+            "address": "789 Ocean Drive",
+            "city": "Miami",
+            "state": "FL",
+            "zip": "33139",
+            "country": "USA",
+            "department": "Marketing",
+            "jobTitle": "Marketing Coordinator",
+            "manager": "usr-010",
+            "role": "User",
+            "status": "Inactive",
+            "lastLogin": "2024-10-15T13:22:00Z",
+            "createdAt": "2021-04-10T00:00:00Z",
+            "updatedAt": "2024-10-15T13:22:00Z",
+            "avatar": "https://randomuser.me/api/portraits/women/23.jpg",
+            "timezone": "America/New_York",
+            "language": "es-US",
+            "twoFactorEnabled": false,
+            "subscriptions": [
+                {
+                    "name": "HubSpot Marketing",
+                    "type": "Professional",
+                    "status": "Suspended",
+                    "cost": 800,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-04-10T00:00:00Z",
+                    "endDate": "2024-10-10T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.view"
+            ],
+            "assignedServices": [
+                "srv-011",
+                "srv-005"
+            ],
+            "emergencyContact": {
+                "name": "Carlos Rodriguez",
+                "relationship": "Father",
+                "phone": "+1-555-567-8902",
+                "email": "c.rodriguez@yahoo.com"
+            }
+        },
+        {
+            "id": "usr-005",
+            "firstName": "David",
+            "lastName": "Thompson",
+            "email": "david.thompson@techcorp.com",
+            "phone": "+1-555-678-9012",
+            "address": "2341 Pine Street",
+            "city": "Seattle",
+            "state": "WA",
+            "zip": "98101",
+            "country": "USA",
+            "department": "Sales",
+            "jobTitle": "Account Executive",
+            "manager": "usr-011",
+            "role": "User",
+            "status": "Active",
+            "lastLogin": "2024-12-12T11:30:00Z",
+            "createdAt": "2021-05-05T00:00:00Z",
+            "updatedAt": "2024-12-12T11:30:00Z",
+            "avatar": "https://randomuser.me/api/portraits/men/67.jpg",
+            "timezone": "America/Los_Angeles",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "Salesforce CRM",
+                    "type": "Professional",
+                    "status": "Active",
+                    "cost": 165,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-05-05T00:00:00Z",
+                    "endDate": "2025-05-05T00:00:00Z"
+                },
+                {
+                    "name": "Zoom Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 19.99,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-05-05T00:00:00Z",
+                    "endDate": "2025-05-05T00:00:00Z"
+                },
+                {
+                    "name": "Slack Enterprise Grid",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 26.25,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-05-05T00:00:00Z",
+                    "endDate": "2025-05-05T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.view",
+                "user.edit_own"
+            ],
+            "assignedServices": [
+                "srv-013",
+                "srv-011",
+                "srv-005",
+                "srv-006",
+                "srv-010"
+            ],
+            "emergencyContact": {
+                "name": "Amanda Thompson",
+                "relationship": "Sister",
+                "phone": "+1-555-678-9013",
+                "email": "amanda.t@gmail.com"
+            }
+        },
+        {
+            "id": "usr-006",
+            "firstName": "Jessica",
+            "lastName": "Williams",
+            "email": "jessica.williams@techcorp.com",
+            "phone": "+1-555-789-0123",
+            "address": "567 Highland Avenue",
+            "city": "Boston",
+            "state": "MA",
+            "zip": "02101",
+            "country": "USA",
+            "department": "Human Resources",
+            "jobTitle": "HR Manager",
+            "manager": null,
+            "role": "Manager",
+            "status": "Active",
+            "lastLogin": "2024-12-13T08:45:00Z",
+            "createdAt": "2020-11-01T00:00:00Z",
+            "updatedAt": "2024-12-13T08:45:00Z",
+            "avatar": "https://randomuser.me/api/portraits/women/78.jpg",
+            "timezone": "America/New_York",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "Office 365 Enterprise",
+                    "type": "E3",
+                    "status": "Active",
+                    "cost": 36,
+                    "billingCycle": "Monthly",
+                    "startDate": "2020-11-01T00:00:00Z",
+                    "endDate": "2025-11-01T00:00:00Z"
+                },
+                {
+                    "name": "Notion Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2020-11-01T00:00:00Z",
+                    "endDate": "2025-11-01T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.create",
+                "user.edit",
+                "user.view_all",
+                "hr.manage"
+            ],
+            "assignedServices": [
+                "srv-011",
+                "srv-005",
+                "srv-006",
+                "srv-009",
+                "srv-018"
+            ],
+            "emergencyContact": {
+                "name": "Robert Williams",
+                "relationship": "Husband",
+                "phone": "+1-555-789-0124",
+                "email": "rob.williams@hotmail.com"
+            }
+        },
+        {
+            "id": "usr-007",
+            "firstName": "Alex",
+            "lastName": "Kumar",
+            "email": "alex.kumar@techcorp.com",
+            "phone": "+1-555-890-1234",
+            "address": "1234 Tech Park Drive",
+            "city": "San Jose",
+            "state": "CA",
+            "zip": "95110",
+            "country": "USA",
+            "department": "DevOps",
+            "jobTitle": "DevOps Engineer",
+            "manager": "usr-003",
+            "role": "User",
+            "status": "Active",
+            "lastLogin": "2024-12-13T07:20:00Z",
+            "createdAt": "2022-01-15T00:00:00Z",
+            "updatedAt": "2024-12-13T07:20:00Z",
+            "avatar": "https://randomuser.me/api/portraits/men/89.jpg",
+            "timezone": "America/Los_Angeles",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "AWS Professional Services",
+                    "type": "Business",
+                    "status": "Active",
+                    "cost": 100,
+                    "billingCycle": "Monthly",
+                    "startDate": "2022-01-15T00:00:00Z",
+                    "endDate": "2025-01-15T00:00:00Z"
+                },
+                {
+                    "name": "GitHub Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 21,
+                    "billingCycle": "Monthly",
+                    "startDate": "2022-01-15T00:00:00Z",
+                    "endDate": "2025-01-15T00:00:00Z"
+                },
+                {
+                    "name": "Notion Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2022-01-15T00:00:00Z",
+                    "endDate": "2025-01-15T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.view",
+                "user.edit_own",
+                "infrastructure.manage"
+            ],
+            "assignedServices": [
+                "srv-002",
+                "srv-008",
+                "srv-011",
+                "srv-017",
+                "srv-018"
+            ],
+            "emergencyContact": {
+                "name": "Priya Kumar",
+                "relationship": "Wife",
+                "phone": "+1-555-890-1235",
+                "email": "priya.k@gmail.com"
+            }
+        },
+        {
+            "id": "usr-008",
+            "firstName": "Rachel",
+            "lastName": "Davis",
+            "email": "rachel.davis@techcorp.com",
+            "phone": "+1-555-901-2345",
+            "address": "876 Broadway Street",
+            "city": "Denver",
+            "state": "CO",
+            "zip": "80202",
+            "country": "USA",
+            "department": "Engineering",
+            "jobTitle": "Principal Engineer",
+            "manager": null,
+            "role": "Manager",
+            "status": "Active",
+            "lastLogin": "2024-12-13T10:00:00Z",
+            "createdAt": "2020-08-01T00:00:00Z",
+            "updatedAt": "2024-12-13T10:00:00Z",
+            "avatar": "https://randomuser.me/api/portraits/women/34.jpg",
+            "timezone": "America/Denver",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "GitHub Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 21,
+                    "billingCycle": "Monthly",
+                    "startDate": "2020-08-01T00:00:00Z",
+                    "endDate": "2025-08-01T00:00:00Z"
+                },
+                {
+                    "name": "Cursor Pro",
+                    "type": "Pro",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2020-08-01T00:00:00Z",
+                    "endDate": "2025-08-01T00:00:00Z"
+                },
+                {
+                    "name": "Notion Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2020-08-01T00:00:00Z",
+                    "endDate": "2025-08-01T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.create",
+                "user.edit",
+                "user.view_all",
+                "tech.lead"
+            ],
+            "assignedServices": [
+                "srv-008",
+                "srv-003",
+                "srv-011",
+                "srv-012",
+                "srv-016",
+                "srv-017"
+            ],
+            "emergencyContact": {
+                "name": "Michael Davis",
+                "relationship": "Brother",
+                "phone": "+1-555-901-2346",
+                "email": "mike.davis@gmail.com"
+            }
+        },
+        {
+            "id": "usr-009",
+            "firstName": "Marcus",
+            "lastName": "Brown",
+            "email": "marcus.brown@techcorp.com",
+            "phone": "+1-555-012-3456",
+            "address": "432 Design District",
+            "city": "Portland",
+            "state": "OR",
+            "zip": "97201",
+            "country": "USA",
+            "department": "Design",
+            "jobTitle": "Creative Director",
+            "manager": null,
+            "role": "Manager",
+            "status": "Active",
+            "lastLogin": "2024-12-12T15:30:00Z",
+            "createdAt": "2020-06-15T00:00:00Z",
+            "updatedAt": "2024-12-12T15:30:00Z",
+            "avatar": "https://randomuser.me/api/portraits/men/45.jpg",
+            "timezone": "America/Los_Angeles",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "Adobe Creative Suite",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 75,
+                    "billingCycle": "Monthly",
+                    "startDate": "2020-06-15T00:00:00Z",
+                    "endDate": "2025-06-15T00:00:00Z"
+                },
+                {
+                    "name": "Figma Professional",
+                    "type": "Professional",
+                    "status": "Active",
+                    "cost": 12,
+                    "billingCycle": "Monthly",
+                    "startDate": "2020-06-15T00:00:00Z",
+                    "endDate": "2025-06-15T00:00:00Z"
+                },
+                {
+                    "name": "Notion Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2020-06-15T00:00:00Z",
+                    "endDate": "2025-06-15T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.create",
+                "user.edit",
+                "user.view_team",
+                "design.lead"
+            ],
+            "assignedServices": [
+                "srv-004",
+                "srv-007",
+                "srv-011",
+                "srv-005",
+                "srv-009"
+            ],
+            "emergencyContact": {
+                "name": "Sandra Brown",
+                "relationship": "Mother",
+                "phone": "+1-555-012-3457",
+                "email": "sandra.brown@yahoo.com"
+            }
+        },
+        {
+            "id": "usr-010",
+            "firstName": "Lisa",
+            "lastName": "Garcia",
+            "email": "lisa.garcia@techcorp.com",
+            "phone": "+1-555-123-4567",
+            "address": "999 Marketing Plaza",
+            "city": "Chicago",
+            "state": "IL",
+            "zip": "60601",
+            "country": "USA",
+            "department": "Marketing",
+            "jobTitle": "Marketing Director",
+            "manager": null,
+            "role": "Manager",
+            "status": "Active",
+            "lastLogin": "2024-12-13T09:45:00Z",
+            "createdAt": "2020-04-01T00:00:00Z",
+            "updatedAt": "2024-12-13T09:45:00Z",
+            "avatar": "https://randomuser.me/api/portraits/women/67.jpg",
+            "timezone": "America/Chicago",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "HubSpot Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 3200,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-04-01T00:00:00Z",
+                    "endDate": "2025-04-01T00:00:00Z"
+                },
+                {
+                    "name": "Slack Enterprise Grid",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 26.25,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-04-01T00:00:00Z",
+                    "endDate": "2025-04-01T00:00:00Z"
+                },
+                {
+                    "name": "Zoom Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 19.99,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-04-01T00:00:00Z",
+                    "endDate": "2025-04-01T00:00:00Z"
+                },
+                {
+                    "name": "Notion Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-04-01T00:00:00Z",
+                    "endDate": "2025-04-01T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.create",
+                "user.edit",
+                "user.view_team",
+                "marketing.lead"
+            ],
+            "assignedServices": [
+                "srv-010",
+                "srv-011",
+                "srv-005",
+                "srv-006",
+                "srv-015"
+            ],
+            "emergencyContact": {
+                "name": "Antonio Garcia",
+                "relationship": "Husband",
+                "phone": "+1-555-123-4568",
+                "email": "antonio.garcia@gmail.com"
+            }
+        },
+        {
+            "id": "usr-011",
+            "firstName": "James",
+            "lastName": "Wilson",
+            "email": "james.wilson@techcorp.com",
+            "phone": "+1-555-234-5678",
+            "address": "777 Sales Tower",
+            "city": "Phoenix",
+            "state": "AZ",
+            "zip": "85001",
+            "country": "USA",
+            "department": "Sales",
+            "jobTitle": "Sales Director",
+            "manager": null,
+            "role": "Manager",
+            "status": "Active",
+            "lastLogin": "2024-12-13T08:15:00Z",
+            "createdAt": "2020-02-01T00:00:00Z",
+            "updatedAt": "2024-12-13T08:15:00Z",
+            "avatar": "https://randomuser.me/api/portraits/men/78.jpg",
+            "timezone": "America/Phoenix",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "Salesforce Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 165,
+                    "billingCycle": "Monthly",
+                    "startDate": "2020-02-01T00:00:00Z",
+                    "endDate": "2025-02-01T00:00:00Z"
+                },
+                {
+                    "name": "Slack Enterprise Grid",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 26.25,
+                    "billingCycle": "Monthly",
+                    "startDate": "2020-02-01T00:00:00Z",
+                    "endDate": "2025-02-01T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.create",
+                "user.edit",
+                "user.view_team",
+                "sales.lead"
+            ],
+            "assignedServices": [
+                "srv-013",
+                "srv-011",
+                "srv-005",
+                "srv-006",
+                "srv-010",
+                "srv-014"
+            ],
+            "emergencyContact": {
+                "name": "Patricia Wilson",
+                "relationship": "Wife",
+                "phone": "+1-555-234-5679",
+                "email": "patricia.wilson@outlook.com"
+            }
+        },
+        {
+            "id": "usr-012",
+            "firstName": "Nina",
+            "lastName": "Patel",
+            "email": "nina.patel@techcorp.com",
+            "phone": "+1-555-345-6789",
+            "address": "555 Analytics Avenue",
+            "city": "Atlanta",
+            "state": "GA",
+            "zip": "30301",
+            "country": "USA",
+            "department": "Data Analytics",
+            "jobTitle": "Data Scientist",
+            "manager": "usr-014",
+            "role": "User",
+            "status": "Active",
+            "lastLogin": "2024-12-12T13:20:00Z",
+            "createdAt": "2022-03-01T00:00:00Z",
+            "updatedAt": "2024-12-12T13:20:00Z",
+            "avatar": "https://randomuser.me/api/portraits/women/89.jpg",
+            "timezone": "America/New_York",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "Tableau Creator",
+                    "type": "Creator",
+                    "status": "Active",
+                    "cost": 75,
+                    "billingCycle": "Monthly",
+                    "startDate": "2022-03-01T00:00:00Z",
+                    "endDate": "2025-03-01T00:00:00Z"
+                },
+                {
+                    "name": "Notion Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2022-03-01T00:00:00Z",
+                    "endDate": "2025-03-01T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.view",
+                "user.edit_own",
+                "data.analyze"
+            ],
+            "assignedServices": [
+                "srv-015",
+                "srv-011",
+                "srv-005",
+                "srv-009"
+            ],
+            "emergencyContact": {
+                "name": "Raj Patel",
+                "relationship": "Father",
+                "phone": "+1-555-345-6790",
+                "email": "raj.patel@gmail.com"
+            }
+        },
+        {
+            "id": "usr-013",
+            "firstName": "Kevin",
+            "lastName": "Lee",
+            "email": "kevin.lee@techcorp.com",
+            "phone": "+1-555-456-7890",
+            "address": "333 Security Street",
+            "city": "Nashville",
+            "state": "TN",
+            "zip": "37201",
+            "country": "USA",
+            "department": "IT Security",
+            "jobTitle": "Security Engineer",
+            "manager": "usr-014",
+            "role": "User",
+            "status": "Active",
+            "lastLogin": "2024-12-13T06:30:00Z",
+            "createdAt": "2021-09-01T00:00:00Z",
+            "updatedAt": "2024-12-13T06:30:00Z",
+            "avatar": "https://randomuser.me/api/portraits/men/23.jpg",
+            "timezone": "America/Chicago",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "1Password Business",
+                    "type": "Business",
+                    "status": "Active",
+                    "cost": 8,
+                    "billingCycle": "Monthly",
+                    "startDate": "2021-09-01T00:00:00Z",
+                    "endDate": "2025-09-01T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.view",
+                "user.edit_own",
+                "security.manage"
+            ],
+            "assignedServices": [
+                "srv-018",
+                "srv-011",
+                "srv-005",
+                "srv-017"
+            ],
+            "emergencyContact": {
+                "name": "Sarah Lee",
+                "relationship": "Sister",
+                "phone": "+1-555-456-7891",
+                "email": "sarah.lee@yahoo.com"
+            }
+        },
+        {
+            "id": "usr-014",
+            "firstName": "Dr. Amanda",
+            "lastName": "Foster",
+            "email": "amanda.foster@techcorp.com",
+            "phone": "+1-555-567-8901",
+            "address": "111 Technology Boulevard",
+            "city": "Las Vegas",
+            "state": "NV",
+            "zip": "89101",
+            "country": "USA",
+            "department": "IT",
+            "jobTitle": "Chief Technology Officer",
+            "manager": null,
+            "role": "Executive",
+            "status": "Active",
+            "lastLogin": "2024-12-13T11:00:00Z",
+            "createdAt": "2019-01-01T00:00:00Z",
+            "updatedAt": "2024-12-13T11:00:00Z",
+            "avatar": "https://randomuser.me/api/portraits/women/56.jpg",
+            "timezone": "America/Los_Angeles",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "Executive Suite",
+                    "type": "All Access",
+                    "status": "Active",
+                    "cost": 500,
+                    "billingCycle": "Monthly",
+                    "startDate": "2019-01-01T00:00:00Z",
+                    "endDate": "2025-01-01T00:00:00Z"
+                },
+                {
+                    "name": "AWS Enterprise Support",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 15000,
+                    "billingCycle": "Monthly",
+                    "startDate": "2019-01-01T00:00:00Z",
+                    "endDate": "2025-01-01T00:00:00Z"
+                },
+                {
+                    "name": "Office 365 Enterprise",
+                    "type": "E5",
+                    "status": "Active",
+                    "cost": 57,
+                    "billingCycle": "Monthly",
+                    "startDate": "2019-01-01T00:00:00Z",
+                    "endDate": "2025-01-01T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "admin.all",
+                "executive.access"
+            ],
+            "assignedServices": [
+                "srv-001",
+                "srv-002",
+                "srv-011",
+                "srv-005",
+                "srv-006",
+                "srv-013",
+                "srv-015",
+                "srv-017"
+            ],
+            "emergencyContact": {
+                "name": "Dr. Richard Foster",
+                "relationship": "Husband",
+                "phone": "+1-555-567-8902",
+                "email": "richard.foster@unlv.edu"
+            }
+        },
+        {
+            "id": "usr-015",
+            "firstName": "Carlos",
+            "lastName": "Mendoza",
+            "email": "carlos.mendoza@techcorp.com",
+            "phone": "+1-555-678-9012",
+            "address": "222 Customer Success Lane",
+            "city": "San Diego",
+            "state": "CA",
+            "zip": "92101",
+            "country": "USA",
+            "department": "Customer Success",
+            "jobTitle": "Customer Success Manager",
+            "manager": "usr-016",
+            "role": "User",
+            "status": "Active",
+            "lastLogin": "2024-12-12T17:00:00Z",
+            "createdAt": "2022-07-01T00:00:00Z",
+            "updatedAt": "2024-12-12T17:00:00Z",
+            "avatar": "https://randomuser.me/api/portraits/men/34.jpg",
+            "timezone": "America/Los_Angeles",
+            "language": "es-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "Customer Platform",
+                    "type": "Professional",
+                    "status": "Active",
+                    "cost": 120,
+                    "billingCycle": "Monthly",
+                    "startDate": "2022-07-01T00:00:00Z",
+                    "endDate": "2025-07-01T00:00:00Z"
+                },
+                {
+                    "name": "Salesforce Service Cloud",
+                    "type": "Professional",
+                    "status": "Active",
+                    "cost": 150,
+                    "billingCycle": "Monthly",
+                    "startDate": "2022-07-01T00:00:00Z",
+                    "endDate": "2025-07-01T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "user.view",
+                "user.edit_own",
+                "customer.manage"
+            ],
+            "assignedServices": [
+                "srv-013",
+                "srv-011",
+                "srv-005",
+                "srv-006",
+                "srv-014"
+            ],
+            "emergencyContact": {
+                "name": "Maria Mendoza",
+                "relationship": "Mother",
+                "phone": "+1-555-678-9013",
+                "email": "maria.mendoza@hotmail.com"
+            }
+        },
+        {
+            "id": "usr-016",
+            "firstName": "Sophie",
+            "lastName": "Taylor",
+            "email": "sophie.taylor@techcorp.com",
+            "phone": "+1-555-789-0123",
+            "address": "888 Operations Center",
+            "city": "Minneapolis",
+            "state": "MN",
+            "zip": "55401",
+            "country": "USA",
+            "department": "Operations",
+            "jobTitle": "VP of Operations",
+            "manager": null,
+            "role": "Executive",
+            "status": "Active",
+            "lastLogin": "2024-12-13T12:15:00Z",
+            "createdAt": "2019-06-01T00:00:00Z",
+            "updatedAt": "2024-12-13T12:15:00Z",
+            "avatar": "https://randomuser.me/api/portraits/women/12.jpg",
+            "timezone": "America/Chicago",
+            "language": "en-US",
+            "twoFactorEnabled": true,
+            "subscriptions": [
+                {
+                    "name": "Operations Suite",
+                    "type": "Executive",
+                    "status": "Active",
+                    "cost": 300,
+                    "billingCycle": "Monthly",
+                    "startDate": "2019-06-01T00:00:00Z",
+                    "endDate": "2025-06-01T00:00:00Z"
+                },
+                {
+                    "name": "Notion Enterprise",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 20,
+                    "billingCycle": "Monthly",
+                    "startDate": "2019-06-01T00:00:00Z",
+                    "endDate": "2025-06-01T00:00:00Z"
+                },
+                {
+                    "name": "Slack Enterprise Grid",
+                    "type": "Enterprise",
+                    "status": "Active",
+                    "cost": 26.25,
+                    "billingCycle": "Monthly",
+                    "startDate": "2019-06-01T00:00:00Z",
+                    "endDate": "2025-06-01T00:00:00Z"
+                }
+            ],
+            "permissions": [
+                "admin.operations",
+                "user.view_all",
+                "executive.access"
+            ],
+            "assignedServices": [
+                "srv-001",
+                "srv-011",
+                "srv-005",
+                "srv-006",
+                "srv-009",
+                "srv-012",
+                "srv-013"
+            ],
+            "emergencyContact": {
+                "name": "James Taylor",
+                "relationship": "Father",
+                "phone": "+1-555-789-0124",
+                "email": "james.taylor@gmail.com"
+            }
+        }
+    ]
+}
