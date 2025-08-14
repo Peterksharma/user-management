@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { Bell } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import AlertFeed from "@/components/page/alerts/global/AlertFeed";
+import AlertFeed from "@/components/page/alerts/AlertFeed";
 import { getUnreadCount } from "@/lib/alertService";
 import { supabase } from "@/lib/supabase";
 
@@ -35,7 +35,7 @@ export default function HeaderAlerts() {
                     schema: 'public',
                     table: 'alerts'
                 },
-                async (payload) => {
+                async () => {
                     // Update unread count when alerts change
                     await fetchUnreadCount();
                 }

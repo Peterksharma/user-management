@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useCallback } from "react";
-import AlertFeed from "@/components/page/alerts/global/AlertFeed";
+import AlertFeed from "@/components/page/alerts/AlertFeed";
 import AlertsFilterBar from "@/components/page/alerts/AlertsFilterBar";
 import AlertsManagementBar from "@/components/page/alerts/AlertsManagementBar";
 
@@ -9,7 +9,7 @@ interface AlertFilters {
     search: string;
     type: string;
     priority: string;
-    readStatus: string;
+    showUnreadOnly: boolean;
 }
 
 export default function Alerts() {
@@ -17,11 +17,11 @@ export default function Alerts() {
         search: "",
         type: "all",
         priority: "all",
-        readStatus: "all"
+        showUnreadOnly: false
     });
 
-    const handleFiltersChange = (newFilters: AlertFilters) => {
-        setFilters(newFilters);
+    const handleFiltersChange = (filters: AlertFilters) => {
+        setFilters(filters);
     };
 
     const handleAlertCreated = useCallback(() => {

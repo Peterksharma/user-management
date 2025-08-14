@@ -7,7 +7,7 @@ import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTr
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Trash2, Settings, Loader2, CheckCircle, XCircle } from "lucide-react";
 import { Label } from "@/components/ui/label";
-import { getAlerts, markAsRead, markAllAsRead, deleteAlert, updateAlert, type Alert } from "@/lib/alertService";
+import { getAlerts, markAsRead, deleteAlert, updateAlert, type Alert } from "@/lib/alertService";
 import { supabase } from "@/lib/supabase";
 
 interface ManageAlertsSheetProps {
@@ -37,7 +37,7 @@ export default function ManageAlertsSheet({ onAlertUpdated }: ManageAlertsSheetP
                         schema: 'public',
                         table: 'alerts'
                     },
-                    (payload: any) => {
+                    (payload) => {
                         console.log('Manage alerts change detected:', payload);
                         
                         if (payload.eventType === 'INSERT') {

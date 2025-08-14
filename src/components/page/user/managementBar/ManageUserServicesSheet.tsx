@@ -1,13 +1,12 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Button } from "@/components/ui/button";
-import { Checkbox } from "@/components/ui/checkbox";
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Label } from "@/components/ui/label";
-import { Trash2, Plus, Settings, Loader2 } from "lucide-react";
+import { Trash2, Edit, Plus, Loader2 } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 
 interface Service {
@@ -45,7 +44,6 @@ export default function ManageUserServicesSheet({ user, onUserServicesUpdated }:
     const [open, setOpen] = useState(false);
     const [loading, setLoading] = useState(false);
     const [services, setServices] = useState<Service[]>([]);
-    const [selectedServices, setSelectedServices] = useState<string[]>([]);
     const [newServiceData, setNewServiceData] = useState({
         serviceId: '',
         status: 'Active',
@@ -108,7 +106,7 @@ export default function ManageUserServicesSheet({ user, onUserServicesUpdated }:
         }
     };
 
-    const handleUpdateUserService = async (userServiceId: string, updates: any) => {
+    const handleUpdateUserService = async (userServiceId: string, updates: Partial<UserService>) => {
         try {
             const { error } = await supabase
                 .from('user_services')
@@ -145,7 +143,7 @@ export default function ManageUserServicesSheet({ user, onUserServicesUpdated }:
         <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
                 <Button variant="outline" size="sm">
-                    <Settings className="w-4 h-4 mr-2" />
+                    <Edit className="w-4 h-4 mr-2" />
                     Manage Services
                 </Button>
             </SheetTrigger>

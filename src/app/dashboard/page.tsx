@@ -1,11 +1,11 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
-import TileBar from "@/components/page/dashboard/tileBar/tileBar";
+import TileBar from "@/components/global/tileBar/tileBar";
 import NavBar from "@/components/global/navBar/navBar";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { CreditCard, PieChart, AlertTriangle, Loader2 } from "lucide-react";
-import AlertFeed from "@/components/page/alerts/global/AlertFeed";
+import AlertFeed from "@/components/page/alerts/AlertFeed";
 import { supabase } from "@/lib/supabase";
 
 interface Service {

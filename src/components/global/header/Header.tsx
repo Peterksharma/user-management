@@ -3,7 +3,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { IoSettings } from "react-icons/io5";
 import { DiDrupal } from "react-icons/di";
-import HeaderAlerts from "../../page/alerts/global/HeaderAlerts";
+import HeaderAlerts from "../../page/alerts/HeaderAlerts";
 
 
 

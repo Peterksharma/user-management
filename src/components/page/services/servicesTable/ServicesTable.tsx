@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Button } from "@/components/ui/button";
-import { ChevronDown, ChevronRight, Edit, Trash2 } from "lucide-react";
+import { ChevronDown, ChevronRight } from "lucide-react";
 import EditServiceSheet from "../managementBar/EditServiceSheet";
 import DeleteServiceSheet from "../managementBar/deleteServiceSheet";
 

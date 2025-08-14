@@ -1,10 +1,41 @@
 "use client";
 
-import { useState, useMemo, useEffect, useCallback } from "react";
-import UserTable from "@/components/page/user/userTable/UserTable";
+import { useState, useEffect, useCallback, useMemo } from "react";
+import { supabase } from "@/lib/supabase";
 import ManagementBar from "@/components/page/user/managementBar/ManagementBar";
 import FilterBar from "@/components/page/user/userTable/FilterBar";
-import { supabase } from "@/lib/supabase";
+import UserTable from "@/components/page/user/userTable/UserTable";
+
+interface User {
+    id: string;
+    first_name: string;
+    last_name: string;
+    email: string;
+    phone: string;
+    department: string;
+    job_title: string;
+    role: string;
+    status: string;
+    last_login: string;
+    timezone: string;
+    created_at: string;
+    updated_at: string;
+    user_services?: Array<{
+        id: string;
+        status: string;
+        assigned_date: string;
+        renewal_date: string;
+        notes: string;
+        services: {
+            id: string;
+            name: string;
+            category: string;
+            cost: number;
+            billing_cycle: string;
+            status: string;
+        };
+    }>;
+}
 
 interface FilterState {
     search: string;
@@ -23,7 +54,7 @@ export default function Users() {
         serviceCategory: "all"
     });
 
-    const [users, setUsers] = useState<any[]>([]);
+    const [users, setUsers] = useState<User[]>([]);
     const [loading, setLoading] = useState(true);
 
     // Fetch users from Supabase
@@ -100,8 +131,8 @@ export default function Users() {
         });
     }, [filters, users]);
 
-    const handleFiltersChange = (newFilters: FilterState) => {
-        setFilters(newFilters);
+    const handleFiltersChange = (filters: FilterState) => {
+        setFilters(filters);
     };
 
     if (loading) {
